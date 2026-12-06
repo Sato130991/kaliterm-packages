@@ -1,0 +1,18 @@
+Package: kaliterm-respaldo
+Version: 1.0.0
+Architecture: all
+Maintainer: KaliTerm <paquetes@kaliterm.invalid>
+Installed-Size: 8
+Filename: pool/main/k/kaliterm-respaldo/kaliterm-respaldo_1.0.0_all.deb
+Size: 2420
+MD5sum: b2090e8377c3da71f4d19e493bc4bd39
+SHA1: 162cffbe22c6cdbd08fffabb3ca5949f067642b0
+SHA256: 04da28edbe904ffe4960080cca5dce5e9dac2b49c1d1d1bc30b33eff9e9db5e0
+Section: utils
+Priority: optional
+Homepage: https://sato130991.github.io/kaliterm-packages/
+Description: Respaldo verificado de KaliTerm (home, paquetes y claves)
+ Comando «respaldo»: empaqueta $HOME, la base de datos de pkg y $PREFIX/etc,
+ comprueba los archivos, los copia a /sdcard/KaliTerm-respaldos y compara
+ la copia byte a byte. «respaldo lista» muestra los respaldos guardados.
+

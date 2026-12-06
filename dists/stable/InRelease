@@ -1,0 +1,36 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA256
+
+Origin: KaliTerm
+Label: KaliTerm
+Suite: stable
+Codename: stable
+Date: Sun, 06 Dec 2026 17:05:09 UTC
+Architectures: aarch64 arm x86_64 i686
+Components: main
+Description: Paquetes propios de KaliTerm
+SHA256:
+ 59382dba06c6503018aa217a3e5b7f7c9878d64359d427d3bc67c236b7a7f602              763 main/binary-aarch64/Packages
+ 59382dba06c6503018aa217a3e5b7f7c9878d64359d427d3bc67c236b7a7f602              763 main/binary-arm/Packages
+ 59382dba06c6503018aa217a3e5b7f7c9878d64359d427d3bc67c236b7a7f602              763 main/binary-i686/Packages
+ 59382dba06c6503018aa217a3e5b7f7c9878d64359d427d3bc67c236b7a7f602              763 main/binary-x86_64/Packages
+ 447391c39085dd0a16961bae8fe392c5557901136ac7e5d3a5c421ae859bd5e8              511 main/binary-aarch64/Packages.gz
+ 447391c39085dd0a16961bae8fe392c5557901136ac7e5d3a5c421ae859bd5e8              511 main/binary-arm/Packages.gz
+ 447391c39085dd0a16961bae8fe392c5557901136ac7e5d3a5c421ae859bd5e8              511 main/binary-i686/Packages.gz
+ 447391c39085dd0a16961bae8fe392c5557901136ac7e5d3a5c421ae859bd5e8              511 main/binary-x86_64/Packages.gz
+-----BEGIN PGP SIGNATURE-----
+
+iQIzBAEBCAAdFiEE+NZSLA0le4wX+ISjlEJeippl0ogFAmsVlcYACgkQlEJeippl
+0oj/Lg//enL4bm+fI4isuKPd5AQpyHLqnbwcLTfsD6z+GMhpmHsqRE/9PgkSiIgR
+gOV9psbIxaWHpBc7IglclxwV40FElzfmLS93OO9gJODIHrmBD7djG+unwWhs01GJ
+fZpaGmo8BFxiIfk0dCD/lUkQipjTAlohp/uyPcAxrYVjImi2gVdPEWYhdEj94ZyN
+fAjn80at1TAZy0TT9uRFsPZSYQZOSkerYyRgYqotw2cDys0i/Xze6c8QGbON7vmA
+cPX2s9h3IlQHaTw0CIE/0yHC4lpxs6OZqmdIC1S7sUwfcaegxYOtY6eg5q6u8cod
+Wa16FpQk1HkJ5Et+4Qpjmng/iZqCDprIKxpXLn41+YhSqnmhKvg7ws72bdSYuYr3
+CVK1mxOuCbx74WRF+F+v+wY4SxtfwewCqzwPwW4jpVqQvSrkKlH3WFSGl8Oehep1
+Rw/e4crhMON0l+K1yZpE3Kh/UMuHutK0boxZtcffLOCVav6qxFcS4PQMGEIvSR4I
+akUdCofCqfvNE00TWrtwen4yG7W00D73bKVB7FpkNxm4I5QxMpqs+mf6dm1GEIHt
+xcBhaSJHhe9Xa+5W2/52cGonocIkEoD65tvpT3opsiMdeLaM8DQNWiJILEGJlB+U
+si8zpfhH2rtp8SFt9rlnEAsDNsXBQJaG+jXlrWYANgC8ZV35XJc=
+=LUZj
+-----END PGP SIGNATURE-----
